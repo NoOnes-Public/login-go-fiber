@@ -1,0 +1,21 @@
+{{ define "member" }}
+<div class="card">
+  <h2>Member Area</h2>
+  {{ with .User }}
+    <div class="row">
+      {{ if .Picture }}<img class="avatar" src="{{ .Picture }}" alt="avatar" />{{ end }}
+      <div>
+        <div><strong>{{ .Name }}</strong></div>
+        <div>{{ .Email }}</div>
+        <div style="color:#94a3b8; font-size: 12px;">sub: {{ .Subject }}</div>
+      </div>
+    </div>
+  {{ end }}
+  <p style="margin-top:14px;">
+    You are authenticated via Noones Delegated OAuth.
+  </p>
+  <p>
+    <a class="btn" href="/logout">Logout</a>
+  </p>
+</div>
+{{ end }}

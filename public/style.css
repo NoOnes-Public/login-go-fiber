@@ -1,0 +1,3 @@
+/* Minimal overrides; most styles are inline in base layout */
+:root { color-scheme: dark; }
+.btn { transition: background-color .15s ease; }
